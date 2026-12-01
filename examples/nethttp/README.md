@@ -45,5 +45,5 @@ This approach is ideal when:
 ## Learn More
 
 - [Go net/http Documentation](https://pkg.go.dev/net/http)
-- [go-sitemap Wiki](../../wiki/)
-- [Basic Usage Guide](../../wiki/Basic-Usage.md)
+- [go-sitemap Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki)
+- [Quick Start](https://github.com/RumenDamyanov/go-sitemap/wiki/Quick-Start)

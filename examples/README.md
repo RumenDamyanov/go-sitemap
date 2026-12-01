@@ -78,10 +78,10 @@ All examples demonstrate:
 
 ## Learn More
 
-- 📚 [go-sitemap Wiki](../wiki/)
-- 🚀 [Quick Start Guide](../wiki/Quick-Start.md)
-- 🔧 [Framework Integration](../wiki/Framework-Integration.md)
-- 🎯 [Best Practices](../wiki/Best-Practices.md)
+- 📚 [go-sitemap Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki)
+- 🚀 [Quick Start](https://github.com/RumenDamyanov/go-sitemap/wiki/Quick-Start)
+- 🔧 [Frameworks](https://github.com/RumenDamyanov/go-sitemap/wiki/Frameworks)
+- 📄 [Formats](https://github.com/RumenDamyanov/go-sitemap/wiki/Formats)
 
 ## Contributing
 

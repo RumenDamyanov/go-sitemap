@@ -41,5 +41,5 @@ go run main.go
 ## Learn More
 
 - [Echo Framework Documentation](https://echo.labstack.com/)
-- [go-sitemap Wiki](../../wiki/)
-- [Framework Integration Guide](../../wiki/Framework-Integration.md)
+- [go-sitemap Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki)
+- [Frameworks](https://github.com/RumenDamyanov/go-sitemap/wiki/Frameworks)

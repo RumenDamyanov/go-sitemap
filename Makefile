@@ -56,6 +56,9 @@ deps:
 # Run all checks
 check: fmt vet lint test
 
+# Vet and test without rewriting files
+quality: vet test
+
 # Help
 help:
 	@echo "Available targets:"

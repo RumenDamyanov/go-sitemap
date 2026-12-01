@@ -1,21 +1,21 @@
 # go-sitemap
 
-[![CI](https://github.com/rumendamyanov/go-sitemap/actions/workflows/ci.yml/badge.svg)](https://github.com/rumendamyanov/go-sitemap/actions/workflows/ci.yml)
-![CodeQL](https://github.com/rumendamyanov/go-sitemap/actions/workflows/github-code-scanning/codeql/badge.svg)
-![Dependabot](https://github.com/rumendamyanov/go-sitemap/actions/workflows/dependabot/dependabot-updates/badge.svg)
-[![codecov](https://codecov.io/gh/rumendamyanov/go-sitemap/branch/master/graph/badge.svg)](https://codecov.io/gh/rumendamyanov/go-sitemap)
+[![CI](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/ci.yml/badge.svg)](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/github-code-scanning/codeql)
+[![Dependabot](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/dependabot/dependabot-updates/badge.svg)](https://github.com/RumenDamyanov/go-sitemap/actions/workflows/dependabot/dependabot-updates)
+[![codecov](https://codecov.io/gh/RumenDamyanov/go-sitemap/branch/master/graph/badge.svg)](https://codecov.io/gh/RumenDamyanov/go-sitemap)
 [![Go Report Card](https://goreportcard.com/badge/go.rumenx.com/sitemap?)](https://goreportcard.com/report/go.rumenx.com/sitemap)
-[![Go Reference](https://pkg.go.dev/badge/github.com/rumendamyanov/go-sitemap.svg)](https://pkg.go.dev/github.com/rumendamyanov/go-sitemap)
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rumendamyanov/go-sitemap/blob/master/LICENSE.md)
+[![Go Reference](https://pkg.go.dev/badge/go.rumenx.com/sitemap.svg)](https://pkg.go.dev/go.rumenx.com/sitemap)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RumenDamyanov/go-sitemap/blob/master/LICENSE.md)
 
-A framework-agnostic Go module for generating sitemaps in XML, TXT, HTML, and Google News formats. Inspired by [php-sitemap](https://github.com/RumenDamyanov/php-sitemap), this package works seamlessly with any Go web framework including Gin, Echo, Fiber, Chi, and standard net/http.
+A framework-agnostic Go module for generating sitemaps in XML, TXT, HTML, and Google News formats. It works with Gin, Echo, Fiber, Chi, and standard net/http. The PHP package is [php-sitemap](https://github.com/RumenDamyanov/php-sitemap) and the TypeScript package is [@rumenx/sitemap](https://github.com/RumenDamyanov/npm-sitemap). Each repository documents its own methods.
 
 ## Features
 
 - **Framework-agnostic**: Use with Gin, Echo, Fiber, Chi, or standard net/http
 - **Multiple formats**: XML, TXT, HTML, Google News, mobile sitemaps
 - **Rich content**: Supports images, videos, translations, alternates, Google News
-- **Modern Go**: Type-safe, extensible, and robust (Go 1.22+)
+- **Modern Go**: Type-safe, extensible, and robust (Go 1.26.10+ or 1.27.3+)
 - **High test coverage**: Comprehensive test suite with CI/CD integration
 - **Easy integration**: Simple API, drop-in for handlers/middleware
 - **Extensible**: Adapters for popular Go web frameworks
@@ -26,7 +26,7 @@ A framework-agnostic Go module for generating sitemaps in XML, TXT, HTML, and Go
 - 📖 [Installation](#installation)
 - 🚀 [Usage Examples](#usage)
 - 🔧 [Framework Adapters](#framework-adapters)
-- 📚 [Documentation Wiki](wiki/)
+- 📚 [Documentation Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki)
 - 🧪 [Testing & Development](#testing--development)
 - 🤝 [Contributing](CONTRIBUTING.md)
 - 🔒 [Security Policy](SECURITY.md)
@@ -262,11 +262,10 @@ sm.AddItems([]sitemap.Item{
 
 For comprehensive documentation and examples:
 
-- 📚 [Quick Start Guide](wiki/Quick-Start.md) - Get up and running quickly
-- 🔧 [Basic Usage](wiki/Basic-Usage.md) - Core functionality and examples
-- 🚀 [Advanced Usage](wiki/Advanced-Usage.md) - Advanced features and customization
-- 🔌 [Framework Integration](wiki/Framework-Integration.md) - Integration with popular frameworks
-- 🎯 [Best Practices](wiki/Best-Practices.md) - Performance tips and recommendations
+- 📚 [Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki) — Formats, indexes, and validation
+- ⚡ [Quick Start](https://github.com/RumenDamyanov/go-sitemap/wiki/Quick-Start)
+- 📄 [Formats](https://github.com/RumenDamyanov/go-sitemap/wiki/Formats)
+- 🧩 [Frameworks](https://github.com/RumenDamyanov/go-sitemap/wiki/Frameworks)
 - 🤝 [Contributing Guidelines](CONTRIBUTING.md) - How to contribute to this project
 - 🔒 [Security Policy](SECURITY.md) - Security guidelines and vulnerability reporting
 - 💝 [Funding & Support](FUNDING.md) - Support and sponsorship information
@@ -298,7 +297,12 @@ go fmt ./...
 
 # Run linter (if installed)
 golangci-lint run
+
+# Vet and test
+make quality
 ```
+
+`make quality` runs `go vet` and `go test`. It does not rewrite source files.
 
 ## Contributing
 
@@ -319,7 +323,7 @@ If you find this package helpful, consider:
 
 - ⭐ Starring the repository
 - 💝 [Supporting development](FUNDING.md)
-- 🐛 [Reporting issues](https://github.com/rumendamyanov/go-sitemap/issues)
+- 🐛 [Reporting issues](https://github.com/RumenDamyanov/go-sitemap/issues)
 - 🤝 [Contributing improvements](CONTRIBUTING.md)
 
 ## License

@@ -50,5 +50,5 @@ go run main.go
 ## Learn More
 
 - [Chi Router Documentation](https://github.com/go-chi/chi)
-- [go-sitemap Wiki](../../wiki/)
-- [Framework Integration Guide](../../wiki/Framework-Integration.md)
+- [go-sitemap Wiki](https://github.com/RumenDamyanov/go-sitemap/wiki)
+- [Frameworks](https://github.com/RumenDamyanov/go-sitemap/wiki/Frameworks)
