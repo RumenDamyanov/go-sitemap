@@ -8,7 +8,9 @@
 [![Go Reference](https://pkg.go.dev/badge/go.rumenx.com/sitemap.svg)](https://pkg.go.dev/go.rumenx.com/sitemap)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/RumenDamyanov/go-sitemap/blob/master/LICENSE.md)
 
-A framework-agnostic Go module for generating sitemaps in XML, TXT, HTML, and Google News formats. It works with Gin, Echo, Fiber, Chi, and standard net/http. The PHP package is [php-sitemap](https://github.com/RumenDamyanov/php-sitemap) and the TypeScript package is [@rumenx/sitemap](https://github.com/RumenDamyanov/npm-sitemap). Each repository documents its own methods.
+A framework-agnostic Go module for generating sitemaps in XML, TXT, HTML, and Google News formats. It works with Gin, Echo, Fiber, Chi, and standard net/http. The PHP package is [php-sitemap](https://github.com/RumenDamyanov/php-sitemap), the TypeScript package is [@rumenx/sitemap](https://github.com/RumenDamyanov/npm-sitemap), and the Rust crate is [rust-sitemap](https://github.com/RumenDamyanov/rust-sitemap). Each repository documents its own methods.
+
+Other Go modules: [go-chatbot](https://github.com/RumenDamyanov/go-chatbot), [go-feed](https://github.com/RumenDamyanov/go-feed), [go-geolocation](https://github.com/RumenDamyanov/go-geolocation), and [go-vcard](https://github.com/RumenDamyanov/go-vcard).
 
 ## Features
 
